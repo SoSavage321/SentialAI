@@ -1,0 +1,26 @@
+# SentinelAI Backend API Dependencies
+
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Data Validation
+pydantic==2.4.2
+
+# CORS Support
+python-multipart==0.0.6
+
+# Optional: Production Server
+gunicorn==21.2.0
+
+# Optional: Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.1
+
+# Optional: Database (if adding persistence)
+# sqlalchemy==2.0.23
+# psycopg2-binary==2.9.9
+
+# Optional: Monitoring
+# prometheus-client==0.19.0
